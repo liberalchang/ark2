@@ -1,0 +1,344 @@
+{
+  "nested": {
+    "Property": {
+      "fields": {
+        "robot_ts": {
+          "type": "int64",
+          "id": 1
+        },
+        "server_ts": {
+          "type": "int64",
+          "id": 2
+        }
+      }
+    },
+    "Packets": {
+      "fields": {
+        "packages": {
+          "rule": "repeated",
+          "type": "Packet",
+          "id": 1
+        },
+        "property": {
+          "type": "Property",
+          "id": 2
+        }
+      }
+    },
+    "Packet": {
+      "fields": {
+        "topic": {
+          "type": "string",
+          "id": 1
+        },
+        "data": {
+          "type": "bytes",
+          "id": 2
+        },
+        "property": {
+          "type": "Property",
+          "id": 3
+        }
+      }
+    },
+    "mooe_msgs": {
+      "nested": {
+        "Property": {
+          "fields": {
+            "robot_ts": {
+              "type": "int64",
+              "id": 1
+            },
+            "server_ts": {
+              "type": "int64",
+              "id": 2
+            }
+          }
+        },
+        "ObstacleArray": {
+          "fields": {
+            "header": {
+              "type": "std_msgs.Header",
+              "id": 1
+            },
+            "obstacle_array": {
+              "rule": "repeated",
+              "type": "Obstacle",
+              "id": 2
+            },
+            "property": {
+              "type": "Property",
+              "id": 3
+            }
+          }
+        },
+        "Obstacle": {
+          "fields": {
+            "id": {
+              "type": "uint32",
+              "id": 1
+            },
+            "status": {
+              "type": "uint32",
+              "id": 2
+            },
+            "length": {
+              "type": "float",
+              "id": 3
+            },
+            "width": {
+              "type": "float",
+              "id": 4
+            },
+            "height": {
+              "type": "float",
+              "id": 5
+            },
+            "mbr": {
+              "type": "Mbr",
+              "id": 6
+            },
+            "vel": {
+              "type": "float",
+              "id": 7
+            },
+            "yaw": {
+              "type": "float",
+              "id": 8
+            },
+            "acc": {
+              "type": "float",
+              "id": 9
+            },
+            "min_dist": {
+              "type": "float",
+              "id": 10
+            },
+            "min_S": {
+              "type": "float",
+              "id": 11
+            },
+            "max_S": {
+              "type": "float",
+              "id": 12
+            },
+            "min_L": {
+              "type": "float",
+              "id": 13
+            },
+            "max_L": {
+              "type": "float",
+              "id": 14
+            },
+            "obs_source": {
+              "type": "uint32",
+              "id": 15
+            },
+            "origin_points": {
+              "rule": "repeated",
+              "type": "geometry_msgs.Point32",
+              "id": 16
+            },
+            "shape": {
+              "rule": "repeated",
+              "type": "geometry_msgs.Point32",
+              "id": 17
+            },
+            "trace_points": {
+              "rule": "repeated",
+              "type": "geometry_msgs.Point32",
+              "id": 18
+            }
+          }
+        },
+        "Mbr": {
+          "fields": {
+            "center_point": {
+              "type": "geometry_msgs.Point32",
+              "id": 1
+            },
+            "left_bottom_point": {
+              "type": "geometry_msgs.Point32",
+              "id": 2
+            },
+            "left_top_point": {
+              "type": "geometry_msgs.Point32",
+              "id": 3
+            },
+            "right_bottom_point": {
+              "type": "geometry_msgs.Point32",
+              "id": 4
+            },
+            "right_top_point": {
+              "type": "geometry_msgs.Point32",
+              "id": 5
+            }
+          }
+        }
+      }
+    },
+    "std_msgs": {
+      "nested": {
+        "Property": {
+          "fields": {
+            "robot_ts": {
+              "type": "int64",
+              "id": 1
+            },
+            "server_ts": {
+              "type": "int64",
+              "id": 2
+            }
+          }
+        },
+        "String": {
+          "fields": {
+            "data": {
+              "type": "string",
+              "id": 1
+            },
+            "property": {
+              "type": "Property",
+              "id": 2
+            }
+          }
+        },
+        "Header": {
+          "fields": {}
+        }
+      }
+    },
+    "geometry_msgs": {
+      "nested": {
+        "Property": {
+          "fields": {
+            "robot_ts": {
+              "type": "int64",
+              "id": 1
+            },
+            "server_ts": {
+              "type": "int64",
+              "id": 2
+            }
+          }
+        },
+        "Point": {
+          "fields": {
+            "x": {
+              "type": "double",
+              "id": 1
+            },
+            "y": {
+              "type": "double",
+              "id": 2
+            },
+            "z": {
+              "type": "double",
+              "id": 3
+            },
+            "property": {
+              "type": "Property",
+              "id": 4
+            }
+          }
+        },
+        "Point32": {
+          "fields": {
+            "x": {
+              "type": "float",
+              "id": 1
+            },
+            "y": {
+              "type": "float",
+              "id": 2
+            },
+            "z": {
+              "type": "float",
+              "id": 3
+            },
+            "property": {
+              "type": "Property",
+              "id": 4
+            }
+          }
+        },
+        "Orientation": {
+          "fields": {
+            "x": {
+              "type": "double",
+              "id": 1
+            },
+            "y": {
+              "type": "double",
+              "id": 2
+            },
+            "z": {
+              "type": "double",
+              "id": 3
+            },
+            "w": {
+              "type": "double",
+              "id": 4
+            },
+            "property": {
+              "type": "Property",
+              "id": 5
+            }
+          }
+        },
+        "Pose": {
+          "fields": {
+            "position": {
+              "type": "Point",
+              "id": 1
+            },
+            "orientation": {
+              "type": "Orientation",
+              "id": 2
+            },
+            "property": {
+              "type": "Property",
+              "id": 3
+            }
+          }
+        },
+        "Vector3": {
+          "fields": {
+            "x": {
+              "type": "double",
+              "id": 1
+            },
+            "y": {
+              "type": "double",
+              "id": 2
+            },
+            "z": {
+              "type": "double",
+              "id": 3
+            },
+            "property": {
+              "type": "Property",
+              "id": 4
+            }
+          }
+        },
+        "Twist": {
+          "fields": {
+            "linear": {
+              "type": "Vector3",
+              "id": 1
+            },
+            "angular": {
+              "type": "Vector3",
+              "id": 2
+            },
+            "property": {
+              "type": "Property",
+              "id": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}

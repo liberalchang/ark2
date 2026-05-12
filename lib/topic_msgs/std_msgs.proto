@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package std_msgs;
+
+message Property {
+    int64 robot_ts = 1;
+    int64 server_ts = 2;
+}
+
+message String {
+    string data = 1;
+    Property property = 2;
+}
+
+message Header {
+}

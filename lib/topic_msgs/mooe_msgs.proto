@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package mooe_msgs;
+
+message Property {
+    int64 robot_ts = 1;
+    int64 server_ts = 2;
+}
+
+message ObstacleArray {
+    std_msgs.Header header = 1;
+    repeated Obstacle obstacle_array = 2;
+    Property property = 3;
+}
+
+message Obstacle {
+    uint32 id = 1;
+    uint32 status = 2;
+    float length = 3;
+    float width = 4;
+    float height = 5;
+    Mbr mbr = 6;
+    float vel = 7;
+    float yaw = 8;
+    float acc = 9;
+    float min_dist = 10;
+    float min_S = 11;
+    float max_S = 12;
+    float min_L = 13;
+    float max_L = 14;
+    uint32 obs_source = 15;
+    repeated geometry_msgs.Point32 origin_points = 16;
+    repeated geometry_msgs.Point32 shape = 17;
+    repeated geometry_msgs.Point32 trace_points = 18;
+}
+
+message Mbr {
+    geometry_msgs.Point32 center_point = 1;
+    geometry_msgs.Point32 left_bottom_point = 2;
+    geometry_msgs.Point32 left_top_point = 3;
+    geometry_msgs.Point32 right_bottom_point = 4;
+    geometry_msgs.Point32 right_top_point = 5;
+}

@@ -1,0 +1,45 @@
+{
+    "environment": {
+        "map_id": "map-kynj-20200508-035320",
+        "rcs_http_server": "http://10.10.12.64",
+        "rcs_robot_server": "ws://10.10.12.64:3000",
+        "mqtt_broker": "mqtt://10.10.12.56:1883",
+        "rcs_token": "FCSEaSzJGs6aSNresFr86tiMKWQX58bcpxRniEFjfQPZDfDaiYY5iY6xwHMmkTeac6Eyy64pYPSTP5ENePaiFkSayKBtn5bQMwnkxzFcTKWWFy6aGTwAcSWjrsCaEP6K",
+        "customer_id": "ARK"
+    },
+    "ui": {
+        "host": "0.0.0.0",
+        "port": 6001,
+        "diting_url": "http://10.10.12.56:8012/mooe-diting/?ARK",
+        "rcs_url": "http://10.10.12.64"
+    },
+    "real_robot": {
+        "real-robot-01": {
+            "ip": "10.10.12.201",
+            "location": [
+                -5.584,
+                -3.700,
+                0.00908978,
+                -0.999959
+            ]
+        },
+        "real-robot-02": {
+            "ip": "10.10.12.202",
+            "location": [
+                -2.584,
+                -3.700,
+                0.00908978,
+                -0.999959
+            ]
+        },
+        "real-robot-03": {
+            "ip": "10.10.12.203",
+            "location": [
+                37.920,
+                -19.960,
+                0,
+                1
+            ]
+        }
+    }
+}

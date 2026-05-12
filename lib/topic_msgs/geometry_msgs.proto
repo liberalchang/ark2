@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package geometry_msgs;
+
+message Property {
+    int64 robot_ts = 1;
+    int64 server_ts = 2;
+}
+
+message Point {
+    double x = 1;
+    double y = 2;
+    double z = 3;
+    Property property = 4;
+}
+
+message Point32 {
+    float x = 1;
+    float y = 2;
+    float z = 3;
+    Property property = 4;
+}
+
+message Orientation {
+    double x = 1;
+    double y = 2;
+    double z = 3;
+    double w = 4;
+    Property property = 5;
+}
+
+message Pose {
+    Point position = 1;
+    Orientation orientation = 2;
+    Property property = 3;
+}
+
+message Vector3 {
+    double x = 1;
+    double y = 2;
+    double z = 3;
+    Property property = 4;
+}
+
+message Twist {
+    Vector3 linear = 1;
+    Vector3 angular = 2;
+    Property property = 3;
+}

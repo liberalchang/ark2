@@ -1,0 +1,80 @@
+{
+  "name": "ark2",
+  "version": "2.5.2",
+  "description": "",
+  "main": "task.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "eslint-fix": "eslint **/*.js --fix",
+    "build": "pkg package.json"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@koa/cors": "^4.0.0",
+    "@koa/router": "^12.0.0",
+    "deepmerge": "^4.3.1",
+    "koa": "^2.13.4",
+    "koa-bodyparser": "^4.3.0",
+    "koa-static": "^5.0.0",
+    "log4js": "^6.5.2",
+    "mqtt": "^4.3.7",
+    "node-fetch": "^2.6.7",
+    "node-localstorage": "^2.2.1",
+    "protobufjs": "^6.11.3",
+    "store2": "^2.14.2",
+    "ws": "^8.8.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.21.0",
+    "eslint-config-standard": "^17.0.0",
+    "eslint-plugin-import": "^2.26.0",
+    "eslint-plugin-n": "^15.2.4",
+    "eslint-plugin-promise": "^6.0.0"
+  },
+  "eslintConfig": {
+    "extends": "standard",
+    "globals": {
+      "utils": true,
+      "config": true,
+      "log": true,
+      "environment": true
+    },
+    "rules": {
+      "semi": [
+        "error",
+        "always"
+      ],
+      "indent": [
+        "error",
+        4
+      ],
+      "camelcase": "off",
+      "no-tabs": "off",
+      "no-return-assign": "off",
+      "n/handle-callback-err": "off",
+      "brace-style": "off",
+      "n/no-callback-literal": "off",
+      "array-callback-return": "off"
+    },
+    "env": {
+      "mocha": true
+    },
+    "ignorePatterns": [
+      "node_modules",
+      "public"
+    ]
+  },
+  "bin": "lib/index.js",
+  "pkg": {
+    "targets": [
+      "node16-linux",
+      "node16-win"
+    ],
+    "assets": [
+      "public/**/*",
+      "keys/**/*"
+    ],
+    "outputPath": "dist"
+  }
+}

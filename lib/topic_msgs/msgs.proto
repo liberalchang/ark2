@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+import "./mooe_msgs.proto";
+import "./std_msgs.proto";
+import "./geometry_msgs.proto";
+
+message Property {
+    int64 robot_ts = 1;
+    int64 server_ts = 2;
+}
+
+message Packets {
+    repeated Packet packages = 1;
+    Property property = 2;
+}
+
+message Packet {
+    string topic = 1;
+    bytes data = 2;
+    Property property = 3;
+}
